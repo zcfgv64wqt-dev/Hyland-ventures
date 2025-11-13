@@ -1,0 +1,297 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Royal Trading | Hyland Ventures Ltd</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #050510;
+      color: #f7f7ff;
+      line-height: 1.6;
+    }
+    a { color: #76b3ff; text-decoration: none; }
+    header {
+      padding: 1.5rem 8vw;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo { font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; }
+    .tag-small { font-size: 0.8rem; opacity: 0.7; }
+
+    .hero {
+      padding: 4rem 8vw 3rem;
+      display: grid;
+      grid-template-columns: minmax(0, 2fr) minmax(0, 1.5fr);
+      gap: 3rem;
+      align-items: center;
+    }
+    .hero h1 {
+      font-size: clamp(2rem, 3.4vw, 3rem);
+      margin-bottom: 1rem;
+    }
+    .hero p {
+      max-width: 600px;
+      opacity: 0.9;
+      margin-bottom: 1.5rem;
+    }
+    .pill {
+      display: inline-flex;
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      border: 1px solid rgba(255,255,255,0.15);
+      opacity: 0.85;
+      margin-bottom: 1rem;
+    }
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 1rem;
+    }
+    .btn {
+      padding: 0.8rem 1.4rem;
+      border-radius: 999px;
+      border: none;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, #f8d14b, #c79619);
+      color: #141414;
+    }
+    .btn-ghost {
+      background: transparent;
+      color: #f7f7ff;
+      border: 1px solid rgba(255,255,255,0.2);
+    }
+    .hero-card {
+      background: radial-gradient(circle at top, #26224c, #090712);
+      border-radius: 1.5rem;
+      padding: 1.75rem;
+      border: 1px solid rgba(255,255,255,0.06);
+    }
+    .hero-card h2 {
+      font-size: 1.1rem;
+      margin-bottom: 0.75rem;
+    }
+    .hero-card ul { list-style: none; font-size: 0.9rem; }
+    .hero-card li { margin-bottom: 0.4rem; }
+    .pill-soft {
+      display: inline-block;
+      font-size: 0.7rem;
+      padding: 0.12rem 0.5rem;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.06);
+      margin-bottom: 0.75rem;
+    }
+
+    section { padding: 3rem 8vw; }
+    h3.section-title {
+      font-size: 1.4rem;
+      margin-bottom: 1.2rem;
+    }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.5rem;
+    }
+    .card {
+      background: #111324;
+      border-radius: 1rem;
+      padding: 1.4rem;
+      border: 1px solid rgba(255,255,255,0.05);
+      font-size: 0.9rem;
+    }
+    .card h4 {
+      margin-bottom: 0.5rem;
+      font-size: 1rem;
+    }
+    .muted { opacity: 0.75; font-size: 0.85rem; }
+
+    .pricing-wrap {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.75rem;
+      align-items: stretch;
+    }
+    .price-tag {
+      font-size: 1.6rem;
+      font-weight: 700;
+      margin: 0.25rem 0;
+    }
+
+    .faq-item {
+      margin-bottom: 1rem;
+      border-bottom: 1px dashed rgba(255,255,255,0.15);
+      padding-bottom: 0.75rem;
+    }
+    .faq-item h4 { font-size: 0.98rem; margin-bottom: 0.25rem; }
+
+    .disclaimer {
+      font-size: 0.75rem;
+      opacity: 0.65;
+      border-top: 1px solid rgba(255,255,255,0.1);
+      padding-top: 1rem;
+      margin-top: 1.5rem;
+    }
+
+    footer {
+      padding: 1.5rem 8vw 2.5rem;
+      font-size: 0.8rem;
+      opacity: 0.7;
+      border-top: 1px solid rgba(255,255,255,0.1);
+    }
+
+    @media (max-width: 768px) {
+      .hero {
+        grid-template-columns: 1fr;
+        padding-top: 2.5rem;
+      }
+      header { padding-bottom: 0; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <div class="logo">Royal Trading</div>
+      <div class="tag-small">by Hyland Ventures Ltd</div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <div class="pill">Private digital consulting & education</div>
+        <h1>Structured guidance, clear systems, and ongoing support for your trading journey.</h1>
+        <p>
+          Royal Trading is a private members’ community operated by Hyland Ventures Ltd.
+          We provide structured guidance, walkthroughs, and digital tools to help you
+          understand and use online trading platforms more confidently.
+          All activity stays in your own account and in your own control.
+        </p>
+        <div class="btn-row">
+          <button class="btn btn-primary">Request Access</button>
+          <button class="btn btn-ghost">Member Login (coming soon)</button>
+        </div>
+        <p class="muted">
+          No financial advice. No guarantees. Educational and technology-focused support only.
+        </p>
+      </div>
+
+      <aside class="hero-card">
+        <span class="pill-soft">Membership snapshot</span>
+        <h2>What members receive</h2>
+        <ul>
+          <li>• Step-by-step onboarding to supported platforms</li>
+          <li>• Access to private Royal Trading Telegram / community channels</li>
+          <li>• Educational content on risk, compounding and platform usage</li>
+          <li>• Ongoing Q&A and support from the team</li>
+        </ul>
+      </aside>
+    </section>
+
+    <section id="how-it-works">
+      <h3 class="section-title">How it works</h3>
+      <div class="grid-3">
+        <div class="card">
+          <h4>1. Join as a member</h4>
+          <p class="muted">
+            New members complete a short onboarding form and pay an initial setup fee.
+            This covers account checks, educational materials, and access to our private channels.
+          </p>
+        </div>
+        <div class="card">
+          <h4>2. Connect your own account</h4>
+          <p class="muted">
+            You open and control your own trading account with a regulated provider.
+            We never hold client funds. Our role is to guide you through the setup
+            and help you understand how to use the tools available.
+          </p>
+        </div>
+        <div class="card">
+          <h4>3. Ongoing support</h4>
+          <p class="muted">
+            Members receive regular updates, education around risk and compounding,
+            and support with platform changes or upgrades. You can choose to stay
+            on a rolling monthly basis.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <h3 class="section-title">Membership & access</h3>
+      <div class="pricing-wrap">
+        <div class="card">
+          <h4>Standard onboarding</h4>
+          <p class="muted">One-time setup and access fee</p>
+          <div class="price-tag">£200</div>
+          <p class="muted">
+            Covers initial onboarding, access to our private community,
+            and your starting educational resources and walkthroughs.
+          </p>
+        </div>
+        <div class="card">
+          <h4>Ongoing membership</h4>
+          <p class="muted">Rolling monthly subscription</p>
+          <div class="price-tag">£25 / month</div>
+          <p class="muted">
+            Continued access to our channels, updates, helpdesk-style support
+            and new educational material. Membership can be cancelled at any time
+            before the next billing date.
+          </p>
+        </div>
+      </div>
+
+      <div class="disclaimer">
+        <strong>Important notice:</strong>
+        Royal Trading and Hyland Ventures Ltd do not provide regulated financial advice,
+        portfolio management or guarantees of profit. All examples and discussions are
+        for educational purposes only. You are fully responsible for any decisions made
+        in your own trading accounts and should only commit funds you can afford to lose.
+      </div>
+    </section>
+
+    <section id="faq">
+      <h3 class="section-title">Key questions</h3>
+      <div class="faq-item">
+        <h4>Do you manage money for clients?</h4>
+        <p class="muted">
+          No. All activity takes place in accounts that are opened and controlled by the client.
+          We do not accept deposits, hold client funds or place trades on anyone’s behalf.
+        </p>
+      </div>
+      <div class="faq-item">
+        <h4>Is this financial advice?</h4>
+        <p class="muted">
+          No. We provide education, technology onboarding and general guidance.
+          We do not recommend specific investments or promise particular returns.
+        </p>
+      </div>
+      <div class="faq-item">
+        <h4>How do I get started?</h4>
+        <p class="muted">
+          Contact us using the details below with a short introduction. If there is space,
+          we’ll send you the next steps and payment link for the onboarding fee.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div>Hyland Ventures Ltd · Company No. 16417594 · United Kingdom</div>
+    <div>General enquiries: <a href="mailto:hyland.ventures19@gmail.com">hyland.ventures19@gmail.com</a></div>
+  </footer>
+</body>
+</html>
